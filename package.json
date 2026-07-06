@@ -1,0 +1,22 @@
+{
+  "name": "swagger-ui-backend-demo",
+  "version": "1.0.0",
+  "description": "A tiny Express API that demonstrates Swagger UI and OpenAPI docs.",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js",
+    "dev": "node --watch app.js"
+  },
+  "keywords": [
+    "swagger",
+    "openapi",
+    "express",
+    "backend"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^4.21.2",
+    "swagger-ui-express": "^5.0.1"
+  }
+}
